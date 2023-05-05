@@ -9,9 +9,10 @@ Documentation for the Walters Art Museum collections API. This API allows you to
 
 The API describes:
 
-  - Objects within the museum collection
-  - Images of the museum objects
-  - Collections, or categories of museum objects
-  - Geographic locations, where the museum objects came from
-  - Exhibitions created by the Walters, featuring the museum objects
-  - Locations within the Walters, where museum objects are displayed
+  - [Objects](https://github.com/WaltersArtMuseum/api-thewalters-org/wiki/objects) within the museum collection [art.csv](https://github.com/WaltersArtMuseum/api-thewalters-org/blob/main/art.csv)
+  - [Media](https://github.com/WaltersArtMuseum/api-thewalters-org/wiki/images), primarily images of the museum objects [media.csv](https://github.com/WaltersArtMuseum/api-thewalters-org/blob/main/media.csv)
+  - Relationships, describing artworks comprised of multiple museum objects [relationships.csv](https://github.com/WaltersArtMuseum/api-thewalters-org/blob/main/relationships.csv)
+  - [Collections](https://github.com/WaltersArtMuseum/api-thewalters-org/wiki/collections), or categories of museum objects [collections.csv](https://github.com/WaltersArtMuseum/api-thewalters-org/blob/main/collections.csv)
+  - [Geographic locations](https://github.com/WaltersArtMuseum/api-thewalters-org/wiki/geographies), where the museum objects came from
+  - [Exhibitions](https://github.com/WaltersArtMuseum/api-thewalters-org/wiki/exhibitions) created by the Walters, featuring the museum objects [exhibitions.csv](https://github.com/WaltersArtMuseum/api-thewalters-org/blob/main/exhibitions.csv)
+  - [Locations](https://github.com/WaltersArtMuseum/api-thewalters-org/wiki/locations) within the Walters, where museum objects are displayed [locations.csv](https://github.com/WaltersArtMuseum/api-thewalters-org/blob/main/locations.csv)
