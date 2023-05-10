@@ -1,16 +1,13 @@
-Walters Art Museum Collections API 
+Locations: Walters Art Museum Collections API
 ===============================================================================
 
+Media are among the [data described by the Walters API](https://github.com/WaltersArtMuseum/api-thewalters-org/wiki).
 
-# Locations
+Locations are areas within the Walters Art Museum where the various museum [objects](objects.md) are on view. A location has two parts: the "site" or building within the museum, and a floor within that site. Generally, the name of a site will not change, while the name of a floor can change from time to time as new installations are created at the museum.
 
-Locations are rooms or galleries within the Walters Art Museum where the various museum [objects](/objects/README.md) are on view. If an object is not currently on view, it will be associated with a 'not on view' location.
+The API is not updated frequently enough to be the best source of information for the location of an artwork. The Walters' [online collection](https://art.thewalters.org/browse/location/) website is more accurate about this.
 
+There are 2 ways to get data related to museum locations:
 
-## Requests
-
-There are 3 requests you can use to get information related to museum locations:
-
-- [GET v1/museum/locations](locations-get.md) Get museum locations via a number of parameters.
-- [GET v1/museum/locations/{id}/objects](locations-objects.md) Get museum objects within a museum location.
-- GET [v1/museum/locations/Room/{id}/objects](locations-room-objects.md) Get museum objects within a specific room (gallery) location by referencing the room name as the ID parameter.
+  - [art.csv](https://raw.githubusercontent.com/WaltersArtMuseum/api-thewalters-org/main/art.csv) includes a field named "MuseumLocation" for each art object.
+  - [locations.csv](https://github.com/WaltersArtMuseum/api-thewalters-org/blob/main/locations.csv) lists each of the museum locations.
