@@ -1,45 +1,58 @@
-Objects: Walters Art Museum Collections API
+`art.csv` a list of museum objects
 ===============================================================================
 
-In museums, an "object" is a piece of art, an artifact or similar item. In APIs an "object" is a piece of data, or a file, etc. These terms can collide, so it helps to distinguish them. A "museum object" is a thing in the museum, and an "API object" is piece of data about that thing.
+In museums, an "object" is a piece of art, an artifact or similar item. In APIs an "object" is a piece of data, or a file, etc. These terms can collide, so it helps to distinguish them. A "museum object" is a thing in the museum's collection as opposed to an "API Object" which is a unit of data.
 
-In the Walters API, `get objects` returns a list of museum objects. Objects have several properties, a unique ID and at least one, but often several images of various sizes.
+art.csv is a list of museum objects. Museum objects have several properties, a unique ID and at least one, but often several images of various sizes (`media.csv`).
 
-For example, an object could be the painting on canvas titled "The Ideal City" by artist Fra Carnevale, dating from the Renaissance, ca. 1480-1484. The resource URL for this object is http://art.thewalters.org/detail/37626. Another example of an object is an earthenware "Camel" created in China, dating from the 7th-8th century. The resource URL for this object is http://art.thewalters.org/detail/7363.
-
-
-Get Objects
---------------------------------------------------------------------------------
-
-There are many requests you can use to get museum objects:
-
-  - [art.csv](https://raw.githubusercontent.com/WaltersArtMuseum/api-thewalters-org/main/art.csv) lists the objects. you can also:
-  - [get objects by collection](collections.md)
-  - [by exhibition](exhibitions.md)
-  - [by geography](geographies.md)
-  - and by [museum location](locations.md).
-
+For example, an object could be the painting on canvas titled "The Ideal City" by artist Fra Carnevale, dating from the Renaissance, ca. 1480-1484. The resource URL for this object is http://art.thewalters.org/detail/37626. Another example of an object is an earthenware "Camel" created in China, dating from the 7th-8th century. The resource URL for this object is http://art.thewalters.org/detail/7363. Note that the resource URL always contains the art object's ID.
 
 
 ### Object Parameters
 
-| Name               | Type      | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| ------------------ | --------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `apikey`           | `string`  | This parameter is required to be defined in every API request. Please [obtain an API key](http://api.thewalters.org/) and include it in your API requests as follows: `http://api.thewalters.org/v1/objects?apikey={your_api_key}`. Be sure to replace `{your_api_key}` with your actual key.                                                                                                                                                                                                |
-| `Keyword`          | `string`  | Not yet available.                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-| `Name`             | `string`  | The kind of object or artwork being described. For example, name values could be sword, painting, figurine, armor, mummy.  Filters "starting with" the value you enter, for example statue will return statue, statues and statuettes.                                                                                                                                                                                                                                                       |
-| `Title`            | `string`  | The proper title or identifying phrase given to an object. For example, title values could be "Bowl with Floral Pattern", "Springtime", "Head of a King", and "Puppies Under a Maple Branch"                                                                                                                                                                                                                                                                                                 |
-| `Object Number`    | `string`  | The accession number given to an object. This number is found on museum labels in galleries and is one unique identifier for an object. Accession numbers can be alpha-numeric and periods separate numeric components. For example, accession numbers could be `37.11`, `22.1`, `2009.20.118`, `1985.20.23-24`, `35.174.17A`, `VO.99 (35.152, 35.153, 35.154, 35.155)`,  and `W.854`                                                                                                                                                                                 |
-| `Creator`          | `string`  | The proper name of the creator of the object, artwork or artifact. Due to the ethnographic nature of the Walters collection, creator is often a nationality or culture. For example, creator values could be Egyptian, James Callowhill, Roman, T'oros Roslin, Claude Monet, Chinese, Iranian.                                                                                                                                                                                               |
-| `CollectionID`     | `integer` | Enter the ID number for a collection to filter objects by the collection they belong to. For more on collections, see [Get Collections](collections.md)                                                                                                                                                                                                                                                                                                                                      |
-| `YearBegin`        | `integer` | Filter objects by the date range they were created, use YearBegin in combination with YearEnd to enter the start year and end year of an object's date created range. Negative numbers represent BC, positive numbers AD. For example YearBegin values could be -300, 200, 1650, 1825.                                                                                                                                                                                                       |
-| `YearEnd`          | `integer` | Filter objects by the date range they were created, use YearEnd in combination with YearBegin to enter the start year and end year of an object's date created range. Negative numbers represent BC, positive numbers AD. For example YearEnd values could be -300, 200, 1650, 1825.                                                                                                                                                                                                         |
-| `Classification`   | `string`  | Classifications are broad categories of types of objects. [A list of classifications](#classifications) is provided below.                                                                                                                                                                                                                                                                                                                                                                   |
-| `Medium`           | `string`  | Medium is the format of an object, art or artifact, or the materials it is made of or were part of it's creation. For example, medium values could be earthenware, ink and pigments on paper, stell and leather, gilded copper, oil on canvas.                                                                                                                                                                                                                                               |
-| `Display Location` | `string`  | Display location is the descriptive gallery name or museum location where the object is on display. Display locations reference three parts, the building (either Centre Street, Charles Street or Hackerman House), the floor and the gallery name. For example, display locations could be "Centre Street: Second Floor: Ancient Treasury" or "Centre Street: Third Floor: Islamic Arms and Armor". "Not on View" is the Display Location of items not on public display in the galleries. |
-| `orderBy`          | `string`  | Enter the name of another parameter that you wish to sort results by.                                                                                                                                                                                                                                                                                                                                                                                                                        |
-| `Page`             | `integer` | Results are returned in paged sets. By default, the page parameter is set to 1 so that the results will show the first page of results. Change this number to return other pages.                                                                                                                                                                                                                                                                                                            |
-| `pageSize`         | `integer` | By default page size is 25 results. Change this number to alter the number of results per page.                                                                                                                                                                                                                                                                                                                                                                                              |
+| Name             | Type      | Description                                                                                                                                                                                                                                                                                                                                                                                                                                            |
+|------------------|-----------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| `ObjectID`       | `integer` | Primary Key. A unique, immutable ID number for data about a museum object. Useful for finding the web page about a musuem object associated with this `ObjectID`.                                                                                                                                                                                                                                                                                      |
+| `Object Number`  | `string`  | Object Number is also known as Accession Number. In libraries, galleries, museums, and archives, an accession number is a unique identifier assigned to each object in the collection. Our Accession numbers are alpha-numeric with periods between their meaningful numeric components. For example, accession numbers could be `37.11`, `22.1`, `2009.20.118`, `1985.20.23-24`, `35.174.17A`, `VO.99 (35.152, 35.153, 35.154, 35.155)`,  and `W.854` |
+| `Sort Number`    | `string`  | `Sort number` is the same as accession number. Sort number is the same as `Object Number`.                                                                                                                                                                                                                                                                                                                                                             |
+| `ObjectName`     | `string`  | ObjectName is not the title. ObjectName defines the kind of object or artwork being described. For example, name values could be `sword`, `painting`, `figurine`, `armor`, or `mummy`.  It can be useful to search for `ObjectName` "starting with" the value you enter, for example a search for `statue` will return `statue`, `statues`, and `statuettes` and all of these may be relevant.                                                         |
+| `DateBeginYear`  | `integer` | Represents a year. Museums often assign a range of dates to describe when a museum object was created. To the best of our knowledge, the art object was created between `DateBeginYear` and `DateEndYear`. Negative numbers represent years BCE or Before the Common Era. Positive numbers represent CE years during the Common Era. For example `DateBeginYear` values could be `-300,` `200`, or `1650`.                                             |
+| `DateEndYear`    | `integer` | Represents a year. To the best of our knowledge, the object was created during or before `DateEndYear`, between `DateBeginYear` and `DateEndYear`. Negative numbers represent BC, positive numbers AD. For example `YearEnd` values could be `-300`, `200`, `1650`, or `1825`.                                                                                                                                                                         |
+| `DateText`       | `string`  | The `DateText` describes the period of time from which the museum object originates.                                                                                                                                                                                                                                                                                                                                                                   |
+| `Title`          | `string`  | The proper title or identifying phrase given to an object. For example, title values could be "Bowl with Floral Pattern", "Springtime", "Head of a King", and "Puppies Under a Maple Branch"                                                                                                                                                                                                                                                           |
+| `Dimensions`     | `string`  | Describes the physical measurements of the museum object: its height, weight, and depth. This is typically described in inches followed by centimeters in parentheses.                                                                                                                                                                                                                                                                                 |
+| `Medium`         | `string`  | `Medium` describes the material or process from which the museum object is made. For example, medium values could be `earthenware`, `ink and pigments on paper`, `stell and leather`, `gilded copper`, or `oil on canvas`.                                                                                                                                                                                                                             |
+| `Style`          | `string`  | An infrequently used descriptor, `Style` describes the names of art and architecture styles, historical periods, and art movements.                                                                                                                                                                                                                                                                                                                    |
+| `Culture`        | `string`  | The culture or civilization from which the museum object originates.                                                                                                                                                                                                                                                                                                                                                                                   |
+| `Inscription`    | `string`  | Any signatures or inscriptions upon the museum object are recorded here.                                                                                                                                                                                                                                                                                                                                                                               |
+| `Classification` | `string`  | A broad categorization of museum objects, using more general terms than `Medium`.                                                                                                                                                                                                                                                                                                                                                                      |
+| `Period`         | `string`  | Currently unused. Refer to `DateText` instead.                                                                                                                                                                                                                                                                                                                                                                                                         |
+| `ResourceURL`    | `string`  | The `ResourceURL` is a URL string for the web page about this museum object. Note that the URL always ends with the museum object's `ObjectID` number. We also provide a PURL or permanant URL for each museum object, with a web address like https://purl.thewalters.org/art/{`Object Number`}. The PURL web address is preferable for print and long-term use.                                                                                      |
+| `Description`    | `string`  | A plaintext description of the museum object.                                                                                                                                                                                                                                                                                                                                                                                                          |
+| `CreditLine` | `string` | The `CreditLine` describes how the museum object came into the collection of the museum. It is a sub-string, and the final part, of `Provenance` |
+| `Keywords` | `string` | Currently unused. |
+| `Provenance` | `string` | Provenance (from the French provenir, 'to come from/forth') describes the chronology of the ownership, custody, or location of a historical object. |
+| `Dynasty` | `string` | The term `dynasty` describes a sequence of rulers who belong to the same lineage and maintain power within a specific region or country. This text describes a dynasty during which the museum object originated.
+| `Reign` | `string` | The `reign` designates a monarch active during the time during which the museum object originated. |
+| `OnView` | `string` | Currently unused. A boolean to designated whether or not a museum object is currently on display in the galleries of the Walters Art Museum. For current information about whether a museum object is on view, refer to its `ResourceURL`. |
+| `GeographyID` | `integer` | Currently unusued. An ID number to reference the geographical location where the museum object originated. |
+| `GeoType` | `string` | Currently unused. Describes the type of geographical location defined by `GeographyID` |
+| `GeographyTerm` | `string` | Currently unused. Describes the type of geographical location defined by `GeographyID` |
+| `GeoHierarchy` | `string` | Currently unused. Describes the type of geographical location defined by `GeographyID` |
+| `Latitude` | `string` | Currently unused. |
+| `LongitudeDirection` | `string` | Currently unused. |
+| `LatitudeNumber` | `string` | Currently unused. |
+| `LongitudeNumber` | `string` | Currently unused. |
+| `RelatedObjects` | `string` | A comma-delimited list, these are `ObjectID` values for museum objects that are closely related to this one.
+| `Images` | `string` | A comma-delimited list, these are filenames of photographs of the museum object (typically JPG files). `Images` values can be used to find images on the web. For example, the image `PS1_54.975_Fnt_DD_T08.jpg` is online at `https://art.thewalters.org/images/art/PS1_54.975_Fnt_DD_T08.jpg`. All image URLS have a pattern like https://art.thewalters.org/images/art/{image} |
+| `CollectionID` | `string` | a comma-delimited list, these are 3-letter codes that refer to diffeernt parts of the Walters Art Museum's Collection. More information about these collections is available in the `collections` data. |
+| `CollectionName` | `string` | The name of one or more museum collections within which this object resides |
+| `MuseumLocation` | `string` | Currently unused. To find our where you can see the museum object in person (if it is currently on view), visit the `ResourceURL` |
+| `LocationString` | `string` | Currently unused. |
+| `Creators` | `string`  | A comma-delimited string, these are ID number(s) that that refers to one or more persons involved with the creation of the museum object. These IDs are foriegn keys that refer to primary keys in the `creators` data. |
+| `Exhibitions` | `string` | A comma-delimited string, these are foriegn keys that refer to exhibitions in the `exhibitions` data. This is a list of every exhibition that has featured the museum object, since the Walters Art Museum was founded in 1934, and in some cases before that time. |
+
+
 
 
 ### Object Classifications
@@ -75,42 +88,3 @@ The classification parameter values can accept any of these values :
   - Leather
 
 
-### Object Response
-
-Here is a sample from a typical response, showing a museum object.
-
-```json
- {"ObjectID":71,
- "ObjectNumber":"48.869",
- "SortNumber":"    48   869",
- "ObjectName":"vases",
- "CollectionID":7,
- "Collection":"18th and 19th Century Art",
- "DateBeginYear":1775,
- "DateEndYear":1800,
- "DateText":"late 18th century",
- "Title":"Venus and putti and Jupiter with a thunderbolt on clouds",
- "Dimensions":"H: 10 3/8 in. (26.3 cm)",
- "Medium":"jasperware",
- "Style":"Neoclassical",
- "Culture":null,
- "Inscriptions":"[Maker's mark] WEDGWOOD, V",
- "Classification":"Ceramics",
- "Period":"Neoclassical",
- "Description":"This jasperware vase has a relief in a top register of Venus and putti on clouds and Jupiter with a thunder bolt. The serpentine handels are white.",
- "CreditLine":"Acquired by Henry Walters, 1911 (?)",
- "ResourceURL":"http://art.thewalters.org/detail/71",
- "Keywords":"Venus; Putti; cloud",
- "Provenance":"E. F. Bonaventure, New York, 1911 (?); Henry Walters, Baltimore, before 1931, by purchase; Walters Art Museum, 1931, by bequest.",
- "Dynasty":null,
- "Reign":null,
- "OnView":0,
- "PublicAccessDate":"2012-12-13T22:00:01.067",
- "Creator":"Josiah Wedgwood (English,1730-1795)",
- "PrimaryImage":{"Tiny":"http://static.thewalters.org/images/PL7_48.869_Fnt_BW_C40.jpg?width=50","Small":"http://static.thewalters.org/images/PL7_48.869_Fnt_BW_C40.jpg?width=100","Medium":"http://static.thewalters.org/images/PL7_48.869_Fnt_BW_C40.jpg?width=150","Large":"http://static.thewalters.org/images/PL7_48.869_Fnt_BW_C40.jpg?width=250","Raw":"http://static.thewalters.org/images/PL7_48.869_Fnt_BW_C40.jpg"},
- "GeoIDs":"1468740",
- "ExhibIDs":"",
- "Images":
- "PL7_48.869_Fnt_BW_C40.jpg",
- "DisplayLocation":"Not on View"}
-```
