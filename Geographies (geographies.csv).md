@@ -1,5 +1,12 @@
+
+
+
+
 Geographies: Walters Art Museum Collections API
 ===============================================================================
+
+**NOTE**: Geography data is not currently available in the static data we provide since API v1, but I'm working to provide as much as possible. -- Dylan K. (2024-09-23)
+
 
 Geographies are among the [data described by the Walters API](https://github.com/WaltersArtMuseum/api-thewalters-org/wiki). Geographies are locations on Earth where museum [objects](objects.md) have been created or discovered, or locations that an object depicts or mentions.
 
@@ -63,7 +70,6 @@ Here is an example of a typical response. In this example, one geography item is
   "ReturnMessage": []
 }
 ```
-
 
 
 Get Geography Objects
