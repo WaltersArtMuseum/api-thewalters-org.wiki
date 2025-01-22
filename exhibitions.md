@@ -2,7 +2,7 @@
 
 
 
-`exhibitions.csv` a list of Walters exhibitions
+Exhibitions (`exhibitions.csv`): A List Of Walters Exhibitions
 ===============================================================================
 
 Exhibitions are among the [data described by the Walters API](https://github.com/WaltersArtMuseum/api-thewalters-org/wiki).

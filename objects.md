@@ -2,7 +2,7 @@
 
 
 
-`art.csv` a list of museum objects
+Art (`art.csv`): A List Of Museum Objects
 ===============================================================================
 
 In museums, an "object" is a piece of art, an artifact or similar item. In APIs an "object" is a piece of data, or a file, etc. These terms can collide, so it helps to distinguish them. A "museum object" is a thing in the museum's collection as opposed to an "API Object" which is a unit of data.

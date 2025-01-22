@@ -2,7 +2,7 @@
 
 
 
-`relationships.csv` connections between museum objects
+Relationships (`relationships.csv`): Connections Between/Among Museum Objects
 ===============================================================================
 
 The [relationships](https://github.com/WaltersArtMuseum/api-thewalters-org/blob/main/relationships.csv) data describes  artworks comprised of multiple museum objects, e.g. "Part of a Set," "One of a Pair," "Part of a Book," etc..

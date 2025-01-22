@@ -2,7 +2,7 @@
 
 
 
-`creators.csv` a list of museum object creators
+Creators (`creators.csv`): A List Of Museum Object Creators
 ===============================================================================
 
 In museums, a "creator" is one or more persons involved with the creation of the museum object.

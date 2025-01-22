@@ -1,4 +1,8 @@
-Media: Walters Art Museum Collections API
+
+
+
+
+Media (`media.csv`): Media Associated with Art Objects
 ================================================================================
 
 Media are among the [data described by the Walters API](https://github.com/WaltersArtMuseum/api-thewalters-org/wiki).
