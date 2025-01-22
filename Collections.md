@@ -2,7 +2,7 @@
 
 
 
-`collections.csv` a list of museum object categories
+Collections (`collections.csv`) a list of museum object categories
 ===============================================================================
 
 Collections are among the [data described by the Walters API](https://github.com/WaltersArtMuseum/api-thewalters-org/wiki). A collection is a group of artworks, artifacts, or similar items within the Walters Art Museum.
