@@ -22,4 +22,4 @@ Creator Parameters
 | `gender`     | `string`  |             |
 | `biography`  | `string`  |             |
 | `date`       | `string`  |             |
-| `CreatorArt` | `string`  | A comma-delimited list of ID number(s) for museum objects associated with this creator, in the `art` data. |
+| `CreatorArt` | `string`  | A pipe-delimited list of ID number(s) for museum objects associated with this creator, in the `art` data. |

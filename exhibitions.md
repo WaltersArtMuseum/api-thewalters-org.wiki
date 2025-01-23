@@ -26,4 +26,4 @@ Exhibition Parameters
 | `BeginYear` | `integer` | The year during which the exhibtiion began. For example beginYear values could be 1950, 1975, 2003.                                                                                                      |
 | `EndYear`   | `integer` | The year during which the exhibtiion ended.                                                                                                                                                              |
 | `Citation`  | `string`  | Exhibition details in "citation" format, including the exhibition's title, dates, venues and cities. For example: `Egypt's Mysterious Book of the Faiyum. The Walters Art Museum, Baltimore. 2013-2015.` |
-| `Objects`   | `string`  | A comma-delimited list of ID number(s) for objects in the `art` data, which are (a) associated with this exhibtiion and (b) currently part the collection of the Walters Art Museum.                     |
+| `Objects`   | `string`  | A pipe-delimited list of ID number(s) for objects in the `art` data, which are (a) associated with this exhibtiion and (b) currently part the collection of the Walters Art Museum.                     |
