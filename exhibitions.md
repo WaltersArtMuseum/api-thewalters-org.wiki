@@ -11,7 +11,7 @@ An "exhibition" is an organized presentation and display of selected museum obje
 
 The exhibitions data lists museum objects exhibitions, but only includes objects from the Walters collection. Although exhibitions frequently include objects from other institutions, those objects are not listed in this data.
 
-Additional information is available from [exhibition catalog publications and other museum publications](http://www.worldcat.org/search?q=au%3AWalters+Art+Museum+%28Baltimore%2C+Md.%29&qt=hot_author),  useful resources for studying Walters' exhibitions. The museum's website lists some information about [exhibitions since 1999](https://thewalters.org/experience/exhibitions/past/), along with some accompanying [press releases](https://thewalters.org/press/), but the API describes a more comprehensive list of exhibitions.
+Additional information is available from [exhibition catalog publications and other museum publications](https://www.worldcat.org/search?q=au%3AWalters+Art+Museum+%28Baltimore%2C+Md.%29&qt=hot_author),  useful resources for studying Walters' exhibitions. The museum's website lists some information about [exhibitions since 1999](https://thewalters.org/experience/exhibitions/past/), along with some accompanying [press releases](https://thewalters.org/press/), but the API describes a more comprehensive list of exhibitions.
 
 
 Exhibition Parameters

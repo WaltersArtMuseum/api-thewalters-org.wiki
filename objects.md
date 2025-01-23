@@ -7,9 +7,15 @@ Art (`art.csv`): A List Of Museum Objects
 
 In museums, an "object" is a piece of art, an artifact or similar item. In APIs an "object" is a piece of data, or a file, etc. These terms can collide, so it helps to distinguish them. A "museum object" is a thing in the museum's collection as opposed to an "API Object" which is a unit of data.
 
-art.csv is a list of museum objects. Museum objects have several properties. These include a unique ID, an accession number (a primary key, essentially) and often one or images or other media (`media.csv`).
+`art.csv` is a list of museum objects. Museum objects have several properties. These include a unique ID, an accession number (another primary key, essentially) and often one or images or other media (`media.csv`).
 
-For example, an object could be the painting on canvas titled "The Ideal City" by artist Fra Carnevale, dating from the Renaissance, ca. 1480-1484. The resource URL for this object is http://art.thewalters.org/detail/37626. Another example of an object is an earthenware "Camel" created in China, dating from the 7th-8th century. The resource URL for this object is http://art.thewalters.org/detail/7363. Note that the resource URL always contains the museum object's ID.
+For example, an object could be the painting on canvas titled "The Ideal City", dating from the Renaissance, ca. 1480-1484. The persistient URL for this object is https://purl.thewalters.org/art/37.677/ .
+
+Another example of an object is an earthenware "Camel" created in China, dating from the 7th-8th century. The persistient URL for this object is https://purl.thewalters.org/art/49.2383/ .
+
+Note that [we endeavor to use persistient URLs](https://purl.thewalters.org/) which typically contain the museum object's accession number, since that is the primary identifier for an object whose title may change, data may move, or whose website representation may evolve over the years.
+
+Here's an overview of the data parameters that describe the museum objects.
 
 
 Museum Object Parameters
