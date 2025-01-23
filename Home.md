@@ -13,7 +13,7 @@ The API describes:
 
   - [Objects](https://github.com/WaltersArtMuseum/api-thewalters-org/wiki/objects) within the museum collection [art.csv](https://github.com/WaltersArtMuseum/api-thewalters-org/blob/main/art.csv)
   - [Media](https://github.com/WaltersArtMuseum/api-thewalters-org/wiki/images), primarily images of the museum objects [media.csv](https://github.com/WaltersArtMuseum/api-thewalters-org/blob/main/media.csv)
-  - Relationships, describing artworks comprised of multiple museum objects [relationships.csv](https://github.com/WaltersArtMuseum/api-thewalters-org/blob/main/relationships.csv)
+  - [Relationships](https://github.com/WaltersArtMuseum/api-thewalters-org/wiki/relationships), describing artworks comprised of multiple museum objects [relationships.csv](https://github.com/WaltersArtMuseum/api-thewalters-org/blob/main/relationships.csv)
   - [Collections](https://github.com/WaltersArtMuseum/api-thewalters-org/wiki/collections), or categories of museum objects [collections.csv](https://github.com/WaltersArtMuseum/api-thewalters-org/blob/main/collections.csv)
   - [Geographic locations](https://github.com/WaltersArtMuseum/api-thewalters-org/wiki/geographies), where the museum objects came from
   - [Exhibitions](https://github.com/WaltersArtMuseum/api-thewalters-org/wiki/exhibitions) created by the Walters, featuring the museum objects [exhibitions.csv](https://github.com/WaltersArtMuseum/api-thewalters-org/blob/main/exhibitions.csv)
